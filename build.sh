@@ -3,7 +3,7 @@
 set -xeuo pipefail
 
 # renovate: datasource=github-tags depName=bootc-dev/bootc
-BOOTC_VERSION="v1.17.4"
+BOOTC_VERSION="v1.17.5"
 
 git clone --depth 1 --branch ${BOOTC_VERSION} "https://github.com/bootc-dev/bootc.git" .
  
