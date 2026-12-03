@@ -2,8 +2,8 @@ images:
   # https://gitlab.com/fedora/ostree/ci-test
   - name: kinoite
     image: quay.io/fedora-ostree-desktops/kinoite
-    tag: 44
-    digest: sha256:fc312687c799938cdea45683109a15374164cfd088f24756ee639efcd0a08752
+    tag: 45
+    digest: sha256:6a7b13560a644b8dac319efb8549d7a906c1f6181d55c7287cea1e0c6cbdf95e
 
   # https://github.com/get-aurora-dev/common
   - name: common
