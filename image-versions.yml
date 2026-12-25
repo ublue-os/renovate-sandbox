@@ -3,7 +3,7 @@ images:
   - name: kinoite
     image: quay.io/fedora-ostree-desktops/kinoite
     tag: 44
-    digest: sha256:fc312687c799938cdea45683109a15374164cfd088f24756ee639efcd0a08752
+    digest: sha256:aaae763d2e40af3f8604b3616c9954df7cc700bd9115b080958a1ccf76c3b7d9
 
   # https://github.com/get-aurora-dev/common
   - name: common
