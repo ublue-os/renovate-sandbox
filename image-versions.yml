@@ -15,7 +15,7 @@ images:
   - name: brew
     image: ghcr.io/ublue-os/brew
     tag: latest
-    digest: sha256:985ed8b7d9dd6a93bde53328e257e9ecd8cb61eaf5780690622ef9e3aa39aba9
+    digest: sha256:f5b0c3d5be70de99294f41517ab95d1d63724ef46e04da8f904272985bffbe0d
 
   # https://github.com/coreos/chunkah
   - name: chunkah
